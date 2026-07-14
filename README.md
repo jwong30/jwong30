@@ -1,10 +1,16 @@
-## Hi there 👋
-- Hi, I'm James Wong.
-- I'm currently studying Computer Engineering.
-- I chose my major because I've always been surrounded by computers and relatives who work with them. This helped me develop a fascination for computers and everything about them.
-- A fun fact about me is: I'm very passionate about working out, and I'll typically go 4 times a week.
-- What do I want to learn from EE 205?  I'm hoping to gain a strong foundation in coding that can help me start my own personal projects.
-- A book or movie I'd recommend is:  Interstellar.
+# Hi, I'm James Wong
+
+I'm a Computer Engineering student at UH Mānoa exploring AI, education technology, and software for community impact.
+
+I’m currently building experience across full-stack development, machine learning, and AI tools for education. My recent work includes contributing to ALU, a retrieval-augmented generation education platform, and building C++ and Python projects through coursework and independent study.
+
+## Interests
+
+- AI and machine learning
+- Education technology
+- Full-stack development
+- Community-centered software
+- Responsible and useful AI systems
 
 
 <!--
